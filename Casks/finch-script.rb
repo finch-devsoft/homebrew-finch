@@ -12,7 +12,7 @@ cask "finch-script" do
 
   name "Finch Script"
   desc "JavaScript & TypeScript, fast and focused."
-  homepage "https://finchcode.surge.sh"
+  homepage "https://finchdev.surge.sh"
 
   depends_on macos: ">= :monterey"
 

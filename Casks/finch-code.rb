@@ -12,7 +12,7 @@ cask "finch-code" do
 
   name "Finch Code IDE"
   desc "Every language. One IDE. Like IntelliJ IDEA, but better."
-  homepage "https://finchcode.surge.sh"
+  homepage "https://finchdev.surge.sh"
 
   depends_on macos: ">= :monterey"
 

@@ -12,7 +12,7 @@ cask "finch-database" do
 
   name "Finch Database"
   desc "PostgreSQL, SQL, JSON, and data files."
-  homepage "https://finchcode.surge.sh"
+  homepage "https://finchdev.surge.sh"
 
   depends_on macos: ">= :monterey"
 

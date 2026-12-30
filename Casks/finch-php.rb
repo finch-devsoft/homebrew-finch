@@ -12,7 +12,7 @@ cask "finch-php" do
 
   name "Finch PHP IDE"
   desc "Dynamic web backend powerhouse."
-  homepage "https://finchcode.surge.sh"
+  homepage "https://finchdev.surge.sh"
 
   depends_on macos: ">= :monterey"
 

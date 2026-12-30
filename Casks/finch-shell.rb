@@ -12,7 +12,7 @@ cask "finch-shell" do
 
   name "Finch Shell"
   desc "Scripts that ship."
-  homepage "https://finchcode.surge.sh"
+  homepage "https://finchdev.surge.sh"
 
   depends_on macos: ">= :monterey"
 

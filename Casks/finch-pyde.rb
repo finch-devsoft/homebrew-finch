@@ -12,7 +12,7 @@ cask "finch-pyde" do
 
   name "Finch Pyde"
   desc "Python, without the bloat."
-  homepage "https://finchcode.surge.sh"
+  homepage "https://finchdev.surge.sh"
 
   depends_on macos: ">= :monterey"
 

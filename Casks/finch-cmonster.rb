@@ -12,7 +12,7 @@ cask "finch-cmonster" do
 
   name "Finch CMonster"
   desc "Tame C, C++, and C#."
-  homepage "https://finchcode.surge.sh"
+  homepage "https://finchdev.surge.sh"
 
   depends_on macos: ">= :monterey"
 

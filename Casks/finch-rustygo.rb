@@ -12,7 +12,7 @@ cask "finch-rustygo" do
 
   name "Finch Rustygo"
   desc "Systems speed for Rust and Go."
-  homepage "https://finchcode.surge.sh"
+  homepage "https://finchdev.surge.sh"
 
   depends_on macos: ">= :monterey"
 

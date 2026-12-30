@@ -12,7 +12,7 @@ cask "finch-docker" do
 
   name "Finch Docker Support IDE"
   desc "Containers, Compose, and remote dev."
-  homepage "https://finchcode.surge.sh"
+  homepage "https://finchdev.surge.sh"
 
   depends_on macos: ">= :monterey"
 

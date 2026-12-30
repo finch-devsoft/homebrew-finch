@@ -12,7 +12,7 @@ cask "finch-cup-of-java" do
 
   name "Finch Cup of Java"
   desc "Fresh-brewed Java IDE."
-  homepage "https://finchcode.surge.sh"
+  homepage "https://finchdev.surge.sh"
 
   depends_on macos: ">= :monterey"
 
