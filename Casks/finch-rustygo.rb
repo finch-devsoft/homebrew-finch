@@ -1,11 +1,12 @@
 cask "finch-rustygo" do
   version "1.1.0"
-  sha256 :no_check
 
   on_arm do
+    sha256 :no_check
     url "https://github.com/finch-devsoft/finch-code/releases/download/v#{version}/finch-rustygo-#{version}-mac-arm64.dmg"
   end
   on_intel do
+    sha256 :no_check
     url "https://github.com/finch-devsoft/finch-code/releases/download/v#{version}/finch-rustygo-#{version}-mac-x64.dmg"
   end
 
